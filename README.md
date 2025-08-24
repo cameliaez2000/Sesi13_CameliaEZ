@@ -1,3 +1,4 @@
+HEAD
 Run test:
 - npm run test
 
@@ -7,3 +8,7 @@ Find appActivity and appPackage
   - example output: ResumedActivity: ActivityRecord{abcd123 io.appium.android.apis/io.appium.android.apis.ApiDemos}
   - appPackage = io.appium.android.apis
   - appActivity = io.appium.android.apis.ApiDemos
+  
+# Sesi13_CameliaEZ
+Tugas QA Sesi 13
+a1b4d80e8755ba4a12fde88cdfa2ff055709a005
